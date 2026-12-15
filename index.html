@@ -3,9 +3,9 @@
 <title>Shri Khata Database Backups</title>
 <style>body{font:18px/1.6 system-ui,sans-serif;max-width:760px;margin:60px auto;padding:0 24px;color:#1c2938}a{color:#1756a9}</style>
 <main><h1>Shri Khata Database Backups</h1>
-<p>A private, owner-operated utility that makes encrypted PostgreSQL database backups for disaster recovery.</p>
-<p>With the account owner's authorization, the utility uploads complete encrypted database generations to a dedicated folder in the owner's Google Drive and verifies each upload by reading it back.</p>
-<p>The backup job runs on the owner's server. The encryption private key is held separately by the owner. This utility is not a public login service.</p>
+<p>Encrypted Shri Khata ERP database backups for disaster recovery, operated by the ERP owner and authorized tenant administrators.</p>
+<p>Where enabled by the platform administrator, each tenant can connect its own Google Drive and opt into backups every 15 minutes. Only that tenant's logical data and Companies are exported. A SaaS administrator's full database backup includes all tenants and uses the SaaS administrator's separately authorized Drive connection.</p>
+<p>Backups are encrypted before upload and read back to verify their SHA-256. ERP users must keep their recovery key separately. Existing owner-operated server backups use a separate public-key encryption workflow.</p>
 <p><a href="privacy.html">Privacy notice and Google Drive access</a></p>
 <p>For support, use the support email displayed on this application's Google authorization screen.</p></main>
 </html>
